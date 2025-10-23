@@ -1,0 +1,540 @@
+/* Estilos específicos para la página de Formulario Producto */
+
+.contenedor-producto {
+    margin: 20px;
+    padding: 0 10px;
+}
+
+/* Estilos para los fieldsets */
+fieldset {
+    border: 5px solid rgba(121, 121, 121, 1);
+    border-radius: 10px;
+    padding: 30px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: bold;
+    font-size: 20px;
+    padding: 0 10px;
+    color: #333;
+    background-color: #f0f0f0;
+    border: 3px solid rgba(121, 121, 121, 1);
+    border-radius: 5px;
+    padding: 8px 20px;
+}
+
+/* Estilos para labels */
+.contenedor-producto label {
+    display: inline-block;
+    margin-bottom: 8px;
+    margin-right: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+}
+
+/* Estilos para inputs de texto */
+.contenedor-producto input[type="text"],
+.contenedor-producto input[type="number"],
+.contenedor-producto input[type="file"] {
+    padding: 10px;
+    font-size: 15px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    transition: border-color 0.3s ease;
+}
+
+.contenedor-producto input[type="text"]:focus,
+.contenedor-producto input[type="number"]:focus {
+    outline: none;
+    border-color: rgba(0, 255, 255);
+}
+
+/* Input de nombre del producto - ancho completo */
+.contenedor-producto input[name="nombreProducto"] {
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Input de precio */
+.contenedor-producto input[type="number"] {
+    width: 150px;
+    margin-right: 10px;
+}
+
+/* Estilos para textarea */
+.contenedor-producto textarea {
+    width: 100%;
+    max-width: 800px;
+    padding: 10px;
+    font-size: 15px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    resize: vertical;
+    transition: border-color 0.3s ease;
+}
+
+.contenedor-producto textarea:focus {
+    outline: none;
+    border-color: rgba(0, 255, 255);
+}
+
+/* Estilos para select */
+.contenedor-producto select {
+    padding: 10px 15px;
+    font-size: 15px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+    margin-right: 15px;
+}
+
+.contenedor-producto select:focus {
+    outline: none;
+    border-color: rgba(0, 255, 255);
+}
+
+/* Estilos para checkboxes */
+.contenedor-producto input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+.contenedor-producto label[for="infoConfidencial"] {
+    display: inline;
+    font-weight: normal;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+/* Estilos para radio buttons */
+.contenedor-producto input[type="radio"] {
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+    margin-left: 0;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+.contenedor-producto label[for="ninguno"],
+.contenedor-producto label[for="transporteGratuito"],
+.contenedor-producto label[for="descuento"] {
+    display: inline;
+    font-weight: normal;
+    cursor: pointer;
+    vertical-align: middle;
+    margin-right: 20px;
+}
+
+/* Grupo de promociones */
+.grupo-promocion {
+    margin: 10px 0;
+}
+
+/* Estilos para botones */
+.contenedor-producto button {
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    border: 3px solid rgba(121, 121, 121, 1);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-right: 15px;
+    margin-top: 10px;
+}
+
+.contenedor-producto button[type="button"]:first-of-type {
+    background-color: rgba(0, 255, 255);
+}
+
+.contenedor-producto button[type="button"]:first-of-type:hover {
+    background-color: rgba(0, 200, 200);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.contenedor-producto button[type="button"]:last-of-type {
+    background-color: #ff6b6b;
+}
+
+.contenedor-producto button[type="button"]:last-of-type:hover {
+    background-color: #ff5252;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.contenedor-producto button:active {
+    transform: translateY(0);
+}
+
+/* Espaciado dentro de fieldsets */
+fieldset > label:first-of-type {
+    margin-top: 0;
+}
+
+/* Estilos para input file */
+.contenedor-producto input[type="file"] {
+    padding: 8px;
+    cursor: pointer;
+    max-width: 400px;
+}
+
+/* Línea de separación entre secciones */
+fieldset br + br {
+    display: block;
+    margin: 5px 0;
+}
+
+/* Responsive para pantallas medianas */
+@media (max-width: 900px) {
+    .contenedor-producto {
+        margin: 15px;
+    }
+    
+    fieldset {
+        padding: 25px 20px;
+    }
+    
+    .contenedor-producto input[type="text"],
+    .contenedor-producto textarea {
+        max-width: 100%;
+    }
+}
+
+/* Responsive para pantallas pequeñas */
+@media (max-width: 600px) {
+    .contenedor-producto {
+        margin: 10px;
+        padding: 0 5px;
+    }
+    
+    fieldset {
+        padding: 20px 15px;
+    }
+    
+    legend {
+        font-size: 18px;
+        padding: 6px 15px;
+    }
+    
+    .contenedor-producto label {
+        font-size: 14px;
+        display: block;
+        margin-bottom: 5px;
+    }
+    
+    .contenedor-producto input[type="text"],
+    .contenedor-producto input[type="number"],
+    .contenedor-producto select,
+    .contenedor-producto textarea,
+    .contenedor-producto input[type="file"] {
+        font-size: 14px;
+        padding: 8px;
+        width: 100%;
+        max-width: 100%;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+    
+    .contenedor-producto input[type="number"] {
+        width: 100%;
+    }
+    
+    .contenedor-producto button {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 10px;
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+    
+    .contenedor-producto label[for="ninguno"],
+    .contenedor-producto label[for="transporteGratuito"],
+    .contenedor-producto label[for="descuento"] {
+        display: block;
+        margin: 8px 0;
+    }
+}
+
+h2{
+  text-align: center;
+  margin-bottom: 50px;
+  color:#FFF;
+  font-family:Verdana, Geneva, sans-serif;
+  font-size: 30px;
+}
+
+.Texto{
+  text-align: center;
+  color:#000;
+  font-family:Arial;
+  font-size: 25px;
+  text-decoration: underline;
+}
+
+.Boton {
+    background-color: #ffffff;
+    border-width:5px;
+    border-style:solid;
+    border-color:rgba(121, 121, 121, 1);
+    border-radius:10px;
+    color: #0000FF;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+/* HEADER - Ocupa las 3 columnas */
+body {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  
+  /* GRID ACTIVADO */
+  display: grid;
+  grid-template-columns: 180px 1fr 380px; /* 3 columnas */
+  grid-template-rows: auto auto auto auto; /* 4 filas */
+  gap: 10px; /* espacio entre elementos */
+}
+
+h2{
+  text-align: center;
+  margin-bottom: 50px;
+  color:#FFF;
+  font-family:Verdana, Geneva, sans-serif;
+  font-size: 30px;
+}
+
+.Texto{
+  text-align: center;
+  color:#000;
+  font-family:Arial;
+  font-size: 25px;
+  text-decoration: underline;
+}
+
+.Boton {
+    background-color: #ffffff;
+    border-width:5px;
+    border-style:solid;
+    border-color:rgba(121, 121, 121, 1);
+    border-radius:10px;
+    color: #0000FF;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+/* HEADER - Ocupa las 3 columnas */
+header {   
+  grid-column: 1 / 4;
+  background-color: rgba(0, 255, 255);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 20px;
+  text-align: center;
+}
+
+header img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* navBar - Ocupa las 3 columnas */
+#navBar {
+  grid-column: 1 / 4;
+  background-color: rgba(255,255,0);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 20px 10px;
+}
+
+/* leftMenu - Columna 1 */
+#leftMenu {
+  grid-column: 1;
+      max-width: 110%; /* El botón ocupará máximo el 90% del contenedor */
+    width: auto;
+    padding: 15px 10px;  
+  background-color: rgba(255, 255, 255);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 50px 10px;
+  text-align: center;
+}
+
+/* content - Columna 2 */
+#content {
+  grid-column: 2;
+  background-color: rgba(51, 153, 51);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 20px;
+}
+
+/* rightMenu - Columna 3 */
+#rightMenu {
+  grid-column: 3;
+  background-color: rgba(0, 0, 0);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 10px;
+}
+
+#rightMenu iframe {
+  width: 100%;
+  height: 250px;
+}
+
+/* footer - Ocupa las 3 columnas */
+#footer {
+  grid-column: 1 / 4;
+  background-color: rgba(255,255,0);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 15px 10px;
+}
+
+header img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* navBar - Ocupa las 3 columnas */
+#navBar {
+  grid-column: 1 / 4;
+  background-color: rgba(255,255,0);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 20px 10px;
+}
+
+#navBar .Texto {
+  text-decoration: none;
+  color: #000;
+  font-size: px;
+  margin: 0 50px; /* Espaciado entre enlaces */
+}
+
+/* leftMenu - Columna 1 */
+#leftMenu {
+  grid-column: 1;
+  background-color: rgba(255, 255, 255);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 50px 10px;
+  text-align: center;
+}
+
+/* content - Columna 2 */
+#content {
+  grid-column: 2;
+  background-color: rgba(51, 153, 51);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 20px;
+}
+
+#content .Texto {
+  text-decoration: none;
+  color: #000;
+  font-size: 25px;
+}
+
+#content .Texto:hover {
+  text-decoration: underline;
+}
+
+/* rightMenu - Columna 3 */
+#rightMenu {
+  grid-column: 3;
+  background-color: rgba(0, 0, 0);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 10px;
+}
+
+#rightMenu iframe {
+  width: 100%;
+  height: 250px;
+}
+
+/* footer - Ocupa las 3 columnas */
+#footer {
+  grid-column: 1 / 4;
+  background-color: rgba(255,255,0);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 15px 10px;
+  text-align: center; 
+}
+
+#footer .Texto {
+  text-decoration: none;
+  color: #000;
+  font-size: 25px;
+  text-decoration: none;
+}
+
+.Texto{
+  text-align: center;
+  color:#000;
+  font-family:Arial;
+  font-size: 25px;
+  text-decoration: none;
+}
+

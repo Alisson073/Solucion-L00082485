@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="contacto.css">
+    <title>Contacto - Aplicación Web ESPE</title>
+</head>
+<body class="body-contacto">
+
+<header class="header-contacto">
+   <img src="../img/logo_ESPE.png" height="120" width="500" alt="Logo ESPE">
+</header>
+
+<nav class="navbar-contacto">
+   <a href="../index.html" class="texto-nav">Inicio</a>
+   <a href="../FormRegistro/registro.html" class="texto-nav">Formulario Registro</a>
+   <a href="../FormProducto/producto.html" class="texto-nav">Formulario Producto</a>
+   <a href="#" class="texto-nav">Matriculas</a>
+</nav>
+
+<main class="contenedor-contacto">
+    <div class="caja-formulario">
+        <h1>Contacto</h1>
+        
+        <form name="FormContacto">
+            <div class="campo-contacto">
+                <label for="email">Correo Electrónico</label>
+                <input type="email" id="email" name="email" placeholder="usuario@mail.com" required>
+            </div>
+            
+            <div class="campo-contacto">
+                <label for="fechaNacimiento">Fecha de Nacimiento</label>
+                <input type="date" id="fechaNacimiento" name="fechaNacimiento" required>
+            </div>
+            
+            <div class="campo-contacto">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Teléfono" required>
+            </div>
+            
+            <input 
+                type="button" 
+                class="boton-enviar" 
+                id="btnEnviar" 
+                value="Enviar" 
+                onclick="validarContacto(this)"
+            >
+        </form>
+    </div>
+</main>
+
+<footer class="footer-contacto">
+</footer>
+
+    <script src="contacto.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Formulario Registro</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="registro.css">
+<style>
+   .contenedor-formularios {
+      display: flex;
+      gap: 20px;
+      margin: 20px;
+   }
+   
+   .contenedor-formularios > div {
+      flex: 1;
+   }
+</style>
+</head>
+<body>
+
+<header>
+   <img src="../img/logo_ESPE.png" height="120" width="500">
+</header>
+
+<div id="navBar">
+   <a href="../index.html" class="Texto">Inicio</a>
+   <a href="../FormProducto/producto.html" class="Texto">Formulario Producto</a>
+   <a href="#" class="Texto">Matriculas</a>
+</div>
+
+<div class="contenedor-formularios">
+   <!-- FORMULARIO DIRECCIÓN DE ENVÍO -->
+   <div>
+      <fieldset>
+         <legend>DIRECCIÓN DE ENVÍO</legend>
+         
+         <label for="calle">Calle Principal</label><br>
+         <input type="text" id="calle" name="calle"><br><br>
+         
+         <label for="transversal">Transversal</label><br>
+         <input type="text" id="transversal" name="transversal"><br><br>
+         
+            <div class="checkboxes">
+            <label>
+               <input type="checkbox" id="propietario" onclick="seleccionarUnico('propietario')">
+               Soy propietario
+            </label>
+            <label>
+            <input type="checkbox" id="tercero" onclick="seleccionarUnico('tercero')">
+                Soy tercero autorizado
+            </label>
+            </div>
+   
+         <label for="cantones">Cantones:</label>
+         <select id="cantones" name="cantones">
+            <option value="quito">Quito</option>
+            <option value="guayaquil">Guayaquil</option>
+            <option value="cuenca">Cuenca</option>
+            <option value="ambato">Ambato</option>
+            <option value="loja">Loja</option>
+         </select><br><br>
+         
+         <button type="button" id="btnEnviar" disabled onclick="enviarDatos()">ENVIAR DATOS</button>
+      </fieldset>
+   </div>
+   
+   <!-- FORMULARIO INFORMACIÓN CONFIDENCIAL -->
+   <div id="formConfidencial" style="display: none;">
+      <fieldset>
+         <legend>INFORMACIÓN CONFIDENCIAL</legend>
+         
+         <label for="codigoPostal">Código Postal:</label><br>
+         <input type="text" id="codigoPostal" name="codigoPostal"><br><br>
+         
+         <label for="referencia">Referencia de la Dirección:</label><br>
+         <textarea id="referencia" name="referencia" rows="5" cols="30"></textarea><br><br>
+         
+         <button type="button" onclick="guardarConfidencial()">Guardar</button>
+      </fieldset>
+   </div>
+</div>
+
+<div id="footer">
+   <a href="../FormContacto/contacto.html" class="Texto">Contacto PARTE III</a>
+</div>
+
+<script src="registro.js"></script>
+
+</body>
+</html>

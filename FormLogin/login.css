@@ -1,0 +1,281 @@
+/* Estilos específicos para la página de login */
+
+/* Reset y estilos del body */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body-login {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.header-login {
+    background-color: rgba(0, 255, 255);
+    padding: 20px;
+    text-align: center;
+    border: 5px solid rgba(121, 121, 121, 1);
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.header-login img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Navbar */
+.navbar-login {
+    background-color: rgba(255, 255, 0);
+    padding: 20px 10px;
+    border: 5px solid rgba(121, 121, 121, 1);
+    border-radius: 10px;
+    margin: 0 10px 10px 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.texto-nav {
+    text-align: center;
+    color: #000;
+    font-family: Arial;
+    font-size: 20px;
+    text-decoration: none;
+    margin: 5px 10px;
+}
+
+.texto-nav:hover {
+    color: #0066cc;
+}
+
+/* Contenedor principal */
+.contenedor-principal-login {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+.contenedor-formularios-login {
+    background-color: #ffffff;
+    border: 5px solid rgba(121, 121, 121, 1);
+    border-radius: 10px;
+    padding: 0;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Pestañas de navegación */
+.pestanas-login {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    background-color: #f0f0f0;
+    border-radius: 10px 10px 0 0;
+    overflow: hidden;
+}
+
+.pestanas-login li {
+    flex: 1;
+}
+
+.pestanas-login li a {
+    display: block;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #e0e0e0;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.pestanas-login li a:hover {
+    background-color: rgba(0, 255, 255, 0.3);
+}
+
+.pestanas-login .pestana-activa a {
+    background-color: rgba(0, 255, 255);
+    color: #000;
+}
+
+/* Contenido del formulario */
+.contenido-formulario {
+    padding: 40px 30px;
+}
+
+.contenido-formulario h2 {
+    text-align: center;
+    color: #000;
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+/* Campos del formulario */
+.campo-formulario {
+    margin-bottom: 25px;
+}
+
+.campo-formulario label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+.campo-formulario input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+.campo-formulario input:focus {
+    outline: none;
+    border-color: rgba(0, 255, 255);
+}
+
+/* Fila de dos columnas */
+.fila-dos-columnas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+/* Enlace olvidaste contraseña */
+.olvidaste-contrasena {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.olvidaste-contrasena a {
+    color: #0066cc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.olvidaste-contrasena a:hover {
+    text-decoration: underline;
+}
+
+/* Botón de submit */
+.boton-submit {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+    background-color: rgba(0, 255, 255);
+    border: 3px solid rgba(121, 121, 121, 1);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.boton-submit:hover {
+    background-color: rgba(0, 200, 200);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.boton-submit:active {
+    transform: translateY(0);
+}
+
+/* Footer */
+.footer-login {
+    background-color: rgba(255, 255, 0);
+    padding: 15px 10px;
+    text-align: center;
+    border: 5px solid rgba(121, 121, 121, 1);
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.texto-footer {
+    text-decoration: none;
+    color: #000;
+    font-size: 20px;
+}
+
+.texto-footer:hover {
+    color: #0066cc;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contenedor-principal-login {
+        padding: 20px 10px;
+    }
+    
+    .contenedor-formularios-login {
+        max-width: 100%;
+    }
+    
+    .contenido-formulario {
+        padding: 30px 20px;
+    }
+    
+    .fila-dos-columnas {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    
+    .pestanas-login li a {
+        padding: 15px 10px;
+        font-size: 16px;
+    }
+    
+    .navbar-login {
+        flex-direction: column;
+    }
+    
+    .texto-nav {
+        font-size: 18px;
+        margin: 5px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .contenido-formulario h2 {
+        font-size: 22px;
+    }
+    
+    .campo-formulario input {
+        padding: 10px;
+        font-size: 14px;
+    }
+    
+    .boton-submit {
+        padding: 12px;
+        font-size: 16px;
+    }
+    
+    .header-login {
+        padding: 15px;
+    }
+    
+    .texto-nav,
+    .texto-footer {
+        font-size: 16px;
+    }
+}

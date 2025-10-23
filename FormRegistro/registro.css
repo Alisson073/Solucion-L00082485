@@ -1,0 +1,682 @@
+/* Estilos específicos para la página de Formulario Registro */
+
+.contenedor-formularios {
+    display: flex;
+    gap: 20px;
+    margin: 20px;
+    flex-wrap: wrap;
+}
+
+.contenedor-formularios > div {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* Estilos para los fieldsets */
+fieldset {
+    border: 5px solid rgba(121, 121, 121, 1);
+    border-radius: 10px;
+    padding: 25px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+legend {
+    font-weight: bold;
+    font-size: 18px;
+    padding: 0 10px;
+    color: #333;
+    background-color: #f0f0f0;
+    border: 3px solid rgba(121, 121, 121, 1);
+    border-radius: 5px;
+    padding: 5px 15px;
+}
+
+/* Estilos para labels */
+fieldset label {
+    display: inline-block;
+    margin-bottom: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+}
+
+/* Estilos para inputs de texto */
+fieldset input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+fieldset input[type="text"]:focus {
+    outline: none;
+    border-color: rgba(0, 255, 255);
+}
+
+/* Estilos para checkboxes */
+fieldset input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+fieldset label[for="propietario"],
+fieldset label[for="tercero"] {
+    display: inline;
+    font-weight: normal;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+/* Estilos para select */
+fieldset select {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+}
+
+fieldset select:focus {
+    outline: none;
+    border-color: rgba(0, 255, 255);
+}
+
+/* Estilos para textarea */
+fieldset textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    resize: vertical;
+    transition: border-color 0.3s ease;
+}
+
+fieldset textarea:focus {
+    outline: none;
+    border-color: rgba(0, 255, 255);
+}
+
+/* Estilos para botones dentro de fieldset */
+fieldset button {
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    background-color: rgba(0, 255, 255);
+    border: 3px solid rgba(121, 121, 121, 1);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+fieldset button:hover:not(:disabled) {
+    background-color: rgba(0, 200, 200);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+fieldset button:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+fieldset button:disabled {
+    background-color: #cccccc;
+    color: #666;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Espaciado entre elementos */
+fieldset > * {
+    margin-bottom: 10px;
+}
+
+fieldset > *:last-child {
+    margin-bottom: 0;
+}
+
+/* Responsive para pantallas medianas */
+@media (max-width: 900px) {
+    .contenedor-formularios {
+        flex-direction: column;
+        margin: 15px;
+        gap: 15px;
+    }
+    
+    .contenedor-formularios > div {
+        min-width: 100%;
+    }
+    
+    fieldset {
+        padding: 20px;
+    }
+}
+
+/* Responsive para pantallas pequeñas */
+@media (max-width: 600px) {
+    .contenedor-formularios {
+        margin: 10px;
+    }
+    
+    fieldset {
+        padding: 15px;
+    }
+    
+    legend {
+        font-size: 16px;
+        padding: 3px 10px;
+    }
+    
+    fieldset label {
+        font-size: 14px;
+    }
+    
+    fieldset input[type="text"],
+    fieldset select,
+    fieldset textarea {
+        padding: 8px;
+        font-size: 14px;
+    }
+    
+    fieldset button {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}
+
+h2{
+  text-align: center;
+  margin-bottom: 50px;
+  color:#FFF;
+  font-family:Verdana, Geneva, sans-serif;
+  font-size: 30px;
+}
+
+.Texto{
+  text-align: center;
+  color:#000;
+  font-family:Arial;
+  font-size: 25px;
+  text-decoration: underline;
+}
+
+.Boton {
+    background-color: #ffffff;
+    border-width:5px;
+    border-style:solid;
+    border-color:rgba(121, 121, 121, 1);
+    border-radius:10px;
+    color: #0000FF;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+/* HEADER - Ocupa las 3 columnas */
+body {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  
+  /* GRID ACTIVADO */
+  display: grid;
+  grid-template-columns: 180px 1fr 380px; /* 3 columnas */
+  grid-template-rows: auto auto auto auto; /* 4 filas */
+  gap: 10px; /* espacio entre elementos */
+}
+
+h2{
+  text-align: center;
+  margin-bottom: 50px;
+  color:#FFF;
+  font-family:Verdana, Geneva, sans-serif;
+  font-size: 30px;
+}
+
+.Texto{
+  text-align: center;
+  color:#000;
+  font-family:Arial;
+  font-size: 25px;
+  text-decoration: underline;
+}
+
+.Boton {
+    background-color: #ffffff;
+    border-width:5px;
+    border-style:solid;
+    border-color:rgba(121, 121, 121, 1);
+    border-radius:10px;
+    color: #0000FF;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+/* HEADER - Ocupa las 3 columnas */
+header {   
+  grid-column: 1 / 4;
+  background-color: rgba(0, 255, 255);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 20px;
+  text-align: center;
+}
+
+header img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* navBar - Ocupa las 3 columnas */
+#navBar {
+  grid-column: 1 / 4;
+  background-color: rgba(255,255,0);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 20px 10px;
+}
+
+/* leftMenu - Columna 1 */
+#leftMenu {
+  grid-column: 1;
+      max-width: 110%; /* El botón ocupará máximo el 90% del contenedor */
+    width: auto;
+    padding: 15px 10px;  
+  background-color: rgba(255, 255, 255);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 50px 10px;
+  text-align: center;
+}
+
+/* content - Columna 2 */
+#content {
+  grid-column: 2;
+  background-color: rgba(51, 153, 51);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 20px;
+}
+
+/* rightMenu - Columna 3 */
+#rightMenu {
+  grid-column: 3;
+  background-color: rgba(0, 0, 0);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 10px;
+}
+
+#rightMenu iframe {
+  width: 100%;
+  height: 250px;
+}
+
+/* footer - Ocupa las 3 columnas */
+#footer {
+  grid-column: 1 / 4;
+  background-color: rgba(255,255,0);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 15px 10px;
+}
+
+header img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* navBar - Ocupa las 3 columnas */
+#navBar {
+  grid-column: 1 / 4;
+  background-color: rgba(255,255,0);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 20px 10px;
+}
+
+#navBar .Texto {
+  text-decoration: none;
+  color: #000;
+  font-size: px;
+  margin: 0 50px; /* Espaciado entre enlaces */
+}
+
+/* leftMenu - Columna 1 */
+#leftMenu {
+  grid-column: 1;
+  background-color: rgba(255, 255, 255);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 50px 10px;
+  text-align: center;
+}
+
+/* content - Columna 2 */
+#content {
+  grid-column: 2;
+  background-color: rgba(51, 153, 51);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 20px;
+}
+
+#content .Texto {
+  text-decoration: none;
+  color: #000;
+  font-size: 25px;
+}
+
+#content .Texto:hover {
+  text-decoration: underline;
+}
+
+/* rightMenu - Columna 3 */
+#rightMenu {
+  grid-column: 3;
+  background-color: rgba(0, 0, 0);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 10px;
+}
+
+#rightMenu iframe {
+  width: 100%;
+  height: 250px;
+}
+
+/* footer - Ocupa las 3 columnas */
+#footer {
+  grid-column: 1 / 4;
+  background-color: rgba(255,255,0);
+  box-sizing:border-box;
+  border-width:5px;
+  border-style:solid;
+  border-color:rgba(121, 121, 121, 1);
+  border-radius:10px;
+  padding: 15px 10px;
+  text-align: center; 
+}
+
+#footer .Texto {
+  text-decoration: none;
+  color: #000;
+  font-size: 25px;
+}
+
+/* Estilos específicos para la página de login */
+
+/* Reset y estilos del body */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body-login {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.header-login {
+    background-color: rgba(0, 255, 255);
+    padding: 20px;
+    text-align: center;
+    border: 5px solid rgba(121, 121, 121, 1);
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.header-login img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Navbar */
+.navbar-login {
+    background-color: rgba(255, 255, 0);
+    padding: 20px 10px;
+    border: 5px solid rgba(121, 121, 121, 1);
+    border-radius: 10px;
+    margin: 0 10px 10px 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.texto-nav {
+    text-align: center;
+    color: #000;
+    font-family: Arial;
+    font-size: 20px;
+    text-decoration: underline;
+    margin: 5px 10px;
+}
+
+.texto-nav:hover {
+    color: #0066cc;
+}
+
+/* Contenedor principal */
+.contenedor-principal-login {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+.contenedor-formularios-login {
+    background-color: #ffffff;
+    border: 5px solid rgba(121, 121, 121, 1);
+    border-radius: 10px;
+    padding: 0;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Pestañas de navegación */
+.pestanas-login {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    background-color: #f0f0f0;
+    border-radius: 10px 10px 0 0;
+    overflow: hidden;
+}
+
+.pestanas-login li {
+    flex: 1;
+}
+
+.pestanas-login li a {
+    display: block;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #e0e0e0;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.pestanas-login li a:hover {
+    background-color: rgba(0, 255, 255, 0.3);
+}
+
+.pestanas-login .pestana-activa a {
+    background-color: rgba(0, 255, 255);
+    color: #000;
+}
+
+/* Contenido del formulario */
+.contenido-formulario {
+    padding: 40px 30px;
+}
+
+.contenido-formulario h2 {
+    text-align: center;
+    color: #000;
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+/* Campos del formulario */
+.campo-formulario {
+    margin-bottom: 25px;
+}
+
+.campo-formulario label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+.campo-formulario input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+.campo-formulario input:focus {
+    outline: none;
+    border-color: rgba(0, 255, 255);
+}
+
+/* Fila de dos columnas */
+.fila-dos-columnas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+/* Enlace olvidaste contraseña */
+.olvidaste-contrasena {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.olvidaste-contrasena a {
+    color: #0066cc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.olvidaste-contrasena a:hover {
+    text-decoration: underline;
+}
+
+/* Botón de submit */
+.boton-submit {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+    background-color: rgba(0, 255, 255);
+    border: 3px solid rgba(121, 121, 121, 1);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.boton-submit:hover {
+    background-color: rgba(0, 200, 200);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.boton-submit:active {
+    transform: translateY(0);
+}
+
+/* Footer */
+.footer-login {
+    background-color: rgba(255, 255, 0);
+    padding: 15px 10px;
+    text-align: center;
+    border: 5px solid rgba(121, 121, 121, 1);
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.texto-footer {
+    text-decoration: none;
+    color: #000;
+    font-size: 20px;
+}
+
+.texto-footer:hover {
+    color: #0066cc;
+}

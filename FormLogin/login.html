@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <title>Login - Aplicación Web ESPE</title>
+</head>
+<body class="body-login">
+
+<header class="header-login">
+   <img src="../img/logo_ESPE.png" height="120" width="500" alt="Logo ESPE">
+</header>
+
+<nav class="navbar-login">
+   <a href="../index.html" class="texto-nav">Inicio</a>
+   <a href="../FormRegistro/registro.html" class="texto-nav">Formulario Registro</a>
+   <a href="../FormProducto/producto.html" class="texto-nav">Formulario Producto</a>
+   <a href="#" class="texto-nav">Matriculas</a>
+</nav>
+
+<main class="contenedor-principal-login">
+    <div class="contenedor-formularios-login">
+        <!-- Pestañas -->
+        <ul class="pestanas-login">
+            <li class="pestana-activa"><a href="#iniciar-sesion" onclick="mostrarTab('iniciar-sesion')">Iniciar Sesión</a></li>
+            <li><a href="#registrarse" onclick="mostrarTab('registrarse')">Registrarse</a></li>
+        </ul>
+
+        <!-- Formulario Iniciar Sesión -->
+        <div id="iniciar-sesion" class="contenido-formulario">
+            <h2>Iniciar Sesión</h2>
+            <form name="FormaLogin" onsubmit="return validarLogin(event)">
+                <div class="campo-formulario">
+                    <label for="usuario">Usuario *</label>
+                    <input type="text" name="usuario" id="usuario" required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="clave">Contraseña *</label>
+                    <input type="password" name="clave" id="clave" required>
+                </div>
+                
+                <div class="olvidaste-contrasena">
+                    <a href="#">¿Se te olvidó la contraseña?</a>
+                </div>
+                
+                <button type="submit" class="boton-submit">Iniciar Sesión</button>
+            </form>
+        </div>
+
+        <!-- Formulario Registrarse -->
+        <div id="registrarse" class="contenido-formulario" style="display: none;">
+            <h2>Registrarse</h2>
+            <form name="FormLoginAvanzado" onsubmit="return validarRegistro(event)">
+                <div class="fila-dos-columnas">
+                    <div class="campo-formulario">
+                        <label for="nom">Nombre *</label>
+                        <input type="text" name="nom" id="nom" required>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="ape">Apellido *</label>
+                        <input type="text" name="ape" id="ape" required>
+                    </div>
+                </div>
+                
+                <div class="campo-formulario">
+                    <label for="usu">Usuario *</label>
+                    <input type="text" name="usu" id="usu" required>
+                </div>
+                
+                <div class="campo-formulario">
+                    <label for="email">Email *</label>
+                    <input type="email" name="email" id="email" required>
+                </div>
+                
+                <div class="campo-formulario">
+                    <label for="pas">Contraseña *</label>
+                    <input type="password" name="pas" id="pas" required>
+                </div>
+                
+                <div class="campo-formulario">
+                    <label for="telefono">Teléfono *</label>
+                    <input type="text" name="telefono" id="telefono" required>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="empresa">Empresa *</label>
+                    <input type="text" name="empresa" id="empresa" required>
+                </div>
+                
+                <div class="campo-formulario">
+                    <label for="fecha">Fecha *</label>
+                    <input type="date" name="fecha" id="fecha" required>
+                </div>
+
+                <button type="submit" class="boton-submit">Registrarse</button>
+            </form>
+        </div>
+    </div>
+</main>
+
+<footer class="footer-login">
+   <a href="../FormContacto/contacto.html" class="texto-footer">Contacto PARTE III</a>
+</footer>
+
+<script src="login.js"></script>
+
+</body>
+</html>
